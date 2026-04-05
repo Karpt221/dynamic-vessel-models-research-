@@ -1,7 +1,5 @@
 from dataclasses import dataclass, asdict
 import pyrallis
-import gymnasium as gym
-import pygame
 import wandb
 import pandas as pd
 from gymnasium import spaces
@@ -30,7 +28,6 @@ from datetime import timedelta
 import utils
 import pandas as pd
 import numpy as np
-import gymnasium as gym
 import minari
 
 class CombinedNormExtractor(torch_layers.CombinedExtractor):
